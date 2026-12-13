@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Compressor de imagem">
+  <!-- Logo Compressor de Imagem (13/12/2026) — identidade Casium:
+       grafite + cobre. Símbolo próprio, irmão do "C" do CASIUM AI e
+       do "A" do AmpBass: dois chevrons angulares comprimindo a
+       moldura da imagem (montanha + sol); o nó no canto da moldura
+       ecoa o núcleo da Casium. Vetor limpo, sem azul, legível em
+       ícone pequeno. -->
+  <defs>
+    <linearGradient id="copper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b07d"/>
+      <stop offset="45%" stop-color="#c47b3a"/>
+      <stop offset="100%" stop-color="#8f5524"/>
+    </linearGradient>
+    <linearGradient id="graphite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2b2f"/>
+      <stop offset="100%" stop-color="#131315"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#graphite)"/>
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="none" stroke="#3a3833" stroke-width="4"/>
+  <!-- Chevrons comprimindo, um de cada lado -->
+  <polyline points="76,162 134,256 76,350" fill="none" stroke="url(#copper)" stroke-width="44" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <polyline points="436,162 378,256 436,350" fill="none" stroke="url(#copper)" stroke-width="44" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <!-- Moldura da imagem -->
+  <rect x="182" y="162" width="148" height="188" fill="none" stroke="#e8b07d" stroke-width="26"/>
+  <!-- Sol e montanha dentro da moldura -->
+  <circle cx="294" cy="214" r="15" fill="#e8b07d"/>
+  <polyline points="202,330 248,262 280,304 300,278 318,330" fill="none" stroke="url(#copper)" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Nó Casium no canto da moldura -->
+  <circle cx="330" cy="350" r="17" fill="#131315"/>
+  <circle cx="330" cy="350" r="10" fill="#e8b07d"/>
+</svg>
